@@ -7,7 +7,7 @@ import { profile } from "./profile.js";
 
 const server = new McpServer({
   name: "thomas-klaushofer-mcp",
-  version: "1.5.1",
+  version: "1.5.2",
 });
 
 // --- Tool: get_career_summary ---
