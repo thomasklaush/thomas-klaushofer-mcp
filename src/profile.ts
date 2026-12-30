@@ -21,7 +21,7 @@ export const profile = {
     twitter: "https://x.com/ThomasKlaush",
   },
 
-  summary: `AI engineer, technical founder and trainer based in Salzburg, Austria. Builds AI that does real work — a personal AI assistant that triages mail, chats, calendars and tickets with Claude (drafts only, nothing sent without him), AI agents with human approval gates and least-privilege tools, and production MCP servers that connect Claude to existing systems — and offers talks, workshops and courses on AI at work, AI agents and AI-assisted development (technical trainer since 2013). Founder & CEO of Kubikos GmbH — a patented IoT fitness sensor platform with 99% accuracy (validated with Paris Lodron University Salzburg). German patent holder. Partnered with Hammer Sport AG; exhibited at FIBO and ISPO Munich. Simultaneously runs Sport Performance Systems e.U. as a freelance consultancy for healthcare IT, hotel management, and energy management software — since mid-2026 with a focus on AI agents, MCP servers, AI documentation pipelines and security. Background in mechatronics and robotics (MSc with distinction, JKU Linz), with a second master's in Legal & Business Aspects in Technology. Professional experience since 2007 (full-time since 2013) spanning semiconductor equipment, industrial automation, embedded systems, mobile apps, cloud architectures, and AI integration. Certified IPMA Project Manager, Strategic & Technical Product Manager.`,
+  summary: `AI engineer, technical founder and trainer based in Salzburg, Austria. Builds AI that does real work — a personal AI assistant that triages mail, chats, calendars and tickets with Claude (drafts only, nothing sent without him), AI agents with human approval gates and least-privilege tools, and production MCP servers that connect Claude to existing systems — and offers talks, workshops and courses on AI at work, AI agents and AI-assisted development (technical trainer 2013–2022). Founder & CEO of Kubikos GmbH — a patented IoT fitness sensor platform with 99% accuracy (validated with Paris Lodron University Salzburg). German patent holder. Partnered with Hammer Sport AG; exhibited at FIBO and ISPO Munich. Simultaneously runs Sport Performance Systems e.U. as a freelance consultancy for healthcare IT, hotel management, and energy management software — since mid-2026 with a focus on AI agents, MCP servers, AI documentation pipelines and security. Background in mechatronics and robotics (MSc with distinction, JKU Linz), with a second master's in Legal & Business Aspects in Technology. Professional experience since 2007 (full-time since 2013) spanning semiconductor equipment, industrial automation, embedded systems, mobile apps, cloud architectures, and AI integration. Certified IPMA Project Manager, Strategic & Technical Product Manager.`,
 
   education: [
     {
@@ -112,11 +112,11 @@ export const profile = {
       tags: ["Semiconductor", "Pre-Sales", "Technical Specification", "Chemical Process Engineering", "Product Management", "Customer Projects"],
     },
     {
-      period: "2013–present",
+      period: "2013–2022",
       company: "WIFI Salzburg",
       role: "Technical Trainer",
-      description: "Part-time instructor for electrical drives and physics. Now also offering talks, workshops and courses on AI (see get_speaking_topics).",
-      tags: ["Teaching", "Electrical Drives", "Physics", "AI Training"],
+      description: "Part-time instructor for electrical drives and physics.",
+      tags: ["Teaching", "Electrical Drives", "Physics"],
     },
   ],
 
@@ -314,7 +314,7 @@ export const profile = {
       "Knowledge workers starting with AI at work",
     ],
     teachingBackground: [
-      "Technical trainer at WIFI Salzburg since 2013 (electrical drives, physics)",
+      "Technical trainer at WIFI Salzburg, 2013–2022 (electrical drives, physics)",
       "AI tooling champion — drives adoption of Claude, MCP servers and automation in engineering teams",
       "International presentations at semiconductor trade shows and symposia (Siconnex)",
       "Has presented Kubikos — an AI-enhanced training app with a high-precision sensor — on several occasions",
@@ -372,7 +372,7 @@ export const profile = {
       },
       {
         role: "Solutions Architect, Applied AI (Beneficial Deployments)",
-        fitSummary: "Thomas's healthcare deployment background (rehabilitation clinics, patient apps) and teaching experience (WIFI Salzburg since 2013) map directly to this mission-driven, education/healthcare-focused SA role. His MCP server and Claude Code expertise enable the 'Claude Code enablement' responsibility.",
+        fitSummary: "Thomas's healthcare deployment background (rehabilitation clinics, patient apps) and teaching experience (WIFI Salzburg, 2013–2022) map directly to this mission-driven, education/healthcare-focused SA role. His MCP server and Claude Code expertise enable the 'Claude Code enablement' responsibility.",
         requirementMapping: [
           {
             requirement: "3+ years in a technical role, ideally customer-facing",
@@ -380,7 +380,7 @@ export const profile = {
           },
           {
             requirement: "Experience working in or building trust with education, healthcare, scientific research, nonprofit, or mission-driven organizations",
-            fit: "Deep healthcare: Vagus patient app deployed at rehabilitation clinics across Germany, HL7 hospital system integration, on-site training. Teaching: WIFI Salzburg trainer since 2013. Scientific: 99% sensor accuracy validated with Paris Lodron University.",
+            fit: "Deep healthcare: Vagus patient app deployed at rehabilitation clinics across Germany, HL7 hospital system integration, on-site training. Teaching: WIFI Salzburg trainer, 2013–2022. Scientific: 99% sensor accuracy validated with Paris Lodron University.",
           },
           {
             requirement: "Familiarity with LLM implementation patterns, prompt engineering, evaluation frameworks, agent frameworks",
@@ -388,7 +388,7 @@ export const profile = {
           },
           {
             requirement: "Teaching and mentoring ability",
-            fit: "Professional trainer at WIFI Salzburg since 2013 (electrical drives, physics). AI tooling champion at GMS — trained engineering team on Claude, Cursor, MCP servers.",
+            fit: "Trainer at WIFI Salzburg, 2013–2022 (electrical drives, physics). AI tooling champion at GMS — trained engineering team on Claude, Cursor, MCP servers.",
           },
         ],
       },
@@ -426,7 +426,7 @@ export const profile = {
       "Published MCP server on npm plus production remote MCP servers (OAuth) running live in the Kubikos product; the Kubikos MCP server is listed in Anthropic's Claude Connectors Directory (community connector) — demonstrates the exact skill Anthropic's FDE role requires, at real scale",
       "MLBT master (Legal & Business Aspects in Technology) — relevant for enterprise AI deployments with compliance",
       "Healthcare IT expertise — HL7, rehabilitation clinics, patient apps (directly relevant to Beneficial Deployments)",
-      "Teaching experience — WIFI Salzburg trainer since 2013, can translate complex AI concepts for diverse audiences",
+      "Teaching experience — WIFI Salzburg trainer, 2013–2022, can translate complex AI concepts for diverse audiences",
       "Startup ecosystem native — FACTORY alumnus, Investors Lounge winner, Startup World Cup, FitTech Club",
       "German native speaker, English C2, Russian B2 — rare language combination for DACH market coverage",
     ],
